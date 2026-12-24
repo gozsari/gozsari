@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="t">
+<title id="t">A ligand docking into a protein pocket</title>
+<rect width="480" height="150" rx="12" fill="#12302F"/>
+<path d="M0 150V104C38 78 72 92 104 80C138 66 168 62 190 74C206 84 202 124 240 124C278 124 274 84 290 74C314 60 346 70 376 82C410 94 444 76 480 100V150Z" fill="#2F6B67"/>
+<path d="M190 74C206 84 202 124 240 124C278 124 274 84 290 74" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round"/>
+<g fill="#1B4644">
+<circle cx="58.0" cy="118.0" r="13"/>
+<circle cx="118.0" cy="112.0" r="17"/>
+<circle cx="168.0" cy="122.0" r="10"/>
+<circle cx="322.0" cy="112.0" r="14"/>
+<circle cx="372.0" cy="122.0" r="11"/>
+<circle cx="424.0" cy="116.0" r="16"/>
+</g>
+<g stroke="#D5EFEB" stroke-width="3.5" stroke-linecap="round">
+<line x1="240.0" y1="33.0" x2="256.5" y2="42.5"/>
+<line x1="256.5" y1="42.5" x2="256.5" y2="61.5"/>
+<line x1="256.5" y1="61.5" x2="240.0" y2="71.0"/>
+<line x1="240.0" y1="71.0" x2="223.5" y2="61.5"/>
+<line x1="223.5" y1="61.5" x2="223.5" y2="42.5"/>
+<line x1="223.5" y1="42.5" x2="240.0" y2="33.0"/>
+<line x1="240.0" y1="71.0" x2="240.0" y2="91.0"/>
+<line x1="256.5" y1="42.5" x2="273.5" y2="32.5"/>
+</g>
+<g fill="#D5EFEB">
+<circle cx="240.0" cy="33.0" r="4.5"/>
+<circle cx="256.5" cy="42.5" r="4.5"/>
+<circle cx="256.5" cy="61.5" r="4.5"/>
+<circle cx="240.0" cy="71.0" r="4.5"/>
+<circle cx="223.5" cy="61.5" r="4.5"/>
+<circle cx="223.5" cy="42.5" r="4.5"/>
+</g>
+<g fill="#2DD4BF">
+<circle cx="240.0" cy="91.0" r="7"/>
+<circle cx="273.5" cy="32.5" r="7"/>
+</g>
+<g stroke="#2DD4BF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round">
+<line x1="233.0" y1="98.0" x2="217.0" y2="109.0"/>
+<line x1="247.0" y1="98.0" x2="263.0" y2="109.0"/>
+</g>
+</svg>
