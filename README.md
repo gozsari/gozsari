@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Gökhan Özsari, Project Lead of SciLifeLab OMERO, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-cells-dark.svg" />
+  <img src="./assets/banner-cells-light.svg" width="100%" alt="Gökhan Özsari, Project Lead of SciLifeLab OMERO, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
 </picture>
 
 <p align="center">
