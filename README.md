@@ -1,102 +1,95 @@
-<h1 align="center">Hi, I'm Gökhan Özsarı</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img src="./assets/banner-light.svg" width="100%" alt="Gökhan Özsari, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
+</picture>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Research+Engineer+%40+Chalmers;Data+Engineer+%40+SciLifeLab+Data+Centre;Ph.D.+in+Computer+Science" alt="Typing SVG" />
-  </a>
+  <a href="https://www.linkedin.com/in/gozsari"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=flat" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-0F766E?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="mailto:gokhan.ozsari@chalmers.se"><img src="https://img.shields.io/badge/Work_email-0F766E?style=flat" alt="Work email: gokhan.ozsari@chalmers.se" /></a>
+  <a href="mailto:gozsari@gmail.com"><img src="https://img.shields.io/badge/Personal_email-0F766E?style=flat&logo=gmail&logoColor=white" alt="Personal email: gozsari@gmail.com" /></a>
 </p>
 
----
+I'm a Research Engineer at Chalmers e-Commons and a Data Engineer at SciLifeLab Data Centre, with a Ph.D. in Computer Science and over 10 years of experience across academia and research infrastructure. I work on large-scale life science data projects, build research tools, and teach data science and machine learning.
 
-## About Me
+**Focus:** Graph Neural Networks · Explainability · Transfer Learning · MLOps · Open Science and FAIR data
 
-I'm a Research Engineer and Data Engineer with over 10 years of experience across academia and research infrastructure. I currently contribute to large-scale life science data projects at Chalmers e-Commons and SciLifeLab Data Centre.
+## Featured Projects
 
-**Research interests:**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gozsari/PocketDock"><img src="./assets/projects/pocketdock.svg" width="100%" alt="Illustration of a ligand docking into a protein pocket" /></a>
+      <h3>PocketDock</h3>
+      <p>Predict binding pockets, dock single ligands or whole libraries, and profile ADMET properties in the browser.</p>
+      <p><a href="https://github.com/gozsari/PocketDock">GitHub</a> · <a href="https://pocketdock.readthedocs.io">Docs</a> · <a href="https://doi.org/10.5281/zenodo.20316456">DOI</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gozsari/DTA-GNN"><img src="./assets/projects/dta-gnn.svg" width="100%" alt="Illustration of a molecular graph passing through a neural network to an affinity plot" /></a>
+      <h3>DTA-GNN</h3>
+      <p>Build leakage-free drug-target affinity datasets from ChEMBL and train graph neural networks for any target.</p>
+      <p><a href="https://github.com/gozsari/DTA-GNN">GitHub</a> · <a href="https://www.sciencedirect.com/science/article/pii/S2352711026001639">Paper</a> · <a href="https://dta-gnn.readthedocs.io">Docs</a> · <a href="https://dta-gnn.serve.scilifelab.se/">Demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://git.chalmers.se/ozsari/capim-app"><img src="./assets/projects/capim.svg" width="100%" alt="Illustration of a multimeric protein with its catalytic site highlighted" /></a>
+      <h3>CAPIM</h3>
+      <p>Predict and analyse catalytic activity and catalytic sites in multimer proteins.</p>
+      <p><a href="https://git.chalmers.se/ozsari/capim-app">GitLab</a> · <a href="https://onlinelibrary.wiley.com/doi/10.1002/pro.70347">Paper</a> · <a href="https://capim-app.serve.scilifelab.se">Website</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gozsari/SLPred"><img src="./assets/projects/slpred.svg" width="100%" alt="Illustration of a cell with a location pin on the nucleus" /></a>
+      <h3>SLPred</h3>
+      <p>Predict the subcellular localization of human proteins using multi-view learning.</p>
+      <p><a href="https://github.com/gozsari/SLPred">GitHub</a> · <a href="https://academic.oup.com/bioinformatics/article/38/17/4226/6633921">Paper</a> · <a href="https://slpred.kansil.org/">Website</a></p>
+    </td>
+  </tr>
+</table>
 
-- Machine Learning & Deep Learning (especially for bioinformatics)
-  - Graph Neural Networks  
-  - Explainability 
-  - Transfer Learning
-- MLOps and scalable data pipelines
-- Open Science and FAIR data principles
-- Research tooling and infrastructure
-- Education and training in data science and machine learning
- 
----
+**More open source**
 
-## Skills & Technologies
+- [Awesome GNN-based Drug Discovery](https://github.com/gozsari/Awesome-GNN-based-drug-discovery): curated papers, resources and tools <img src="https://img.shields.io/github/stars/gozsari/Awesome-GNN-based-drug-discovery?style=flat-square&label=stars&color=0F766E" alt="GitHub stars" align="center" />
+- [ProtFeat](https://github.com/gozsari/ProtFeat): protein feature extraction built on POSSUM and iFeature <img src="https://img.shields.io/github/stars/gozsari/ProtFeat?style=flat-square&label=stars&color=0F766E" alt="GitHub stars" align="center" />
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) |
-| **Data Science & ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Scikit‑learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![PyTorch Geometric](https://img.shields.io/badge/PyG-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![modAL](https://img.shields.io/badge/modAL-333333?style=for-the-badge) |
-| **Explainability** | ![SHAP](https://img.shields.io/badge/SHAP-5C2D91?style=for-the-badge) ![LIME](https://img.shields.io/badge/LIME-2ECC71?style=for-the-badge) ![Captum](https://img.shields.io/badge/Captum-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) |
-| **MLOps & Experiment Tracking** | ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![W&B](https://img.shields.io/badge/W%26B-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black) ![Optuna](https://img.shields.io/badge/Optuna-1674B1?style=for-the-badge&logo=optuna&logoColor=white) |
-| **Web & API Development** | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white) |
-| **Containers, Orchestration & Automation** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white) |
-| **Version Control & CI/CD** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) |
-| **Other** | ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white) ![Locust](https://img.shields.io/badge/Locust-006600?style=for-the-badge) |
+## Publications
 
----
+- **DTA-GNN: a toolkit for constructing target-specific drug–target affinity datasets and training graph neural networks**<br />
+  *SoftwareX*, 2026 · [doi:10.1016/j.softx.2026.102671](https://doi.org/10.1016/j.softx.2026.102671)
+- **CAPIM: Catalytic activity and site prediction and analysis tool in multimer proteins**<br />
+  *Protein Science*, 2025 · [doi:10.1002/pro.70347](https://doi.org/10.1002/pro.70347)
+- **SLPred: a multi-view subcellular localization prediction tool for multi-location human proteins**<br />
+  *Bioinformatics*, 2022 · [doi:10.1093/bioinformatics/btac458](https://doi.org/10.1093/bioinformatics/btac458)
 
-## Featured Repositories
+See [Google Scholar](https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=en) for the full list.
 
-| Project | Description | Links |
-|---------|-------------|-------|
-| [**PocketDock**](https://github.com/gozsari/PocketDock) | A web-based platform that predicts druggable binding pockets, docks single ligands or whole libraries. | [GitHub](https://github.com/gozsari/PocketDock) · [Docs](https://pocketdock.readthedocs.io) |
-| [**DTA-GNN**](https://github.com/gozsari/DTA-GNN) | Target-specific drug-target affinity dataset builder & GNN trainer | [Paper](https://www.sciencedirect.com/science/article/pii/S2352711026001639) · [Docs](https://dta-gnn.readthedocs.io) |
-| [**SLPred**](https://github.com/gozsari/SLPred) | Subcellular localization predictor using multi-view learning | [Paper](https://academic.oup.com/bioinformatics/article/38/17/4226/6633921) · [Website](https://slpred.kansil.org/) |
-| [**CAPIM**](https://git.chalmers.se/ozsari/capim-app) | Catalytic activity and site prediction in multimer proteins | [Paper](https://onlinelibrary.wiley.com/doi/10.1002/pro.70347) · [Website](https://capim-app.serve.scilifelab.se) |
-| [**ProtFeat**](https://github.com/gozsari/protfeat) | Protein feature extraction tool for bioinformatics pipelines | [GitHub](https://github.com/gozsari/protfeat) |
-| [**Awesome GNN Drug Discovery**](https://github.com/gozsari/Awesome-GNN-based-drug-discovery) | Curated list of GNN-based drug discovery resources | [GitHub](https://github.com/gozsari/Awesome-GNN-based-drug-discovery) |
+## Skills
 
----
+| Area | Tools |
+|---|---|
+| **ML and Explainability** | ![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=2DD4BF) ![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-24292F?style=flat-square&logo=pyg&logoColor=2DD4BF) ![TensorFlow](https://img.shields.io/badge/TensorFlow-24292F?style=flat-square&logo=tensorflow&logoColor=2DD4BF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=2DD4BF) ![modAL](https://img.shields.io/badge/modAL-24292F?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-24292F?style=flat-square) ![LIME](https://img.shields.io/badge/LIME-24292F?style=flat-square) ![Captum](https://img.shields.io/badge/Captum-24292F?style=flat-square) |
+| **MLOps and Data** | ![MLflow](https://img.shields.io/badge/MLflow-24292F?style=flat-square&logo=mlflow&logoColor=2DD4BF) ![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-24292F?style=flat-square&logo=weightsandbiases&logoColor=2DD4BF) ![Optuna](https://img.shields.io/badge/Optuna-24292F?style=flat-square&logo=optuna&logoColor=2DD4BF) ![Jupyter](https://img.shields.io/badge/Jupyter-24292F?style=flat-square&logo=jupyter&logoColor=2DD4BF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=2DD4BF) ![Neo4j](https://img.shields.io/badge/Neo4j-24292F?style=flat-square&logo=neo4j&logoColor=2DD4BF) |
+| **Apps and Infrastructure** | ![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=2DD4BF) ![Streamlit](https://img.shields.io/badge/Streamlit-24292F?style=flat-square&logo=streamlit&logoColor=2DD4BF) ![Gradio](https://img.shields.io/badge/Gradio-24292F?style=flat-square&logo=gradio&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2DD4BF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=2DD4BF) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=2DD4BF) ![Keycloak](https://img.shields.io/badge/Keycloak-24292F?style=flat-square&logo=keycloak&logoColor=2DD4BF) ![Locust](https://img.shields.io/badge/Locust-24292F?style=flat-square&logo=locust&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=2DD4BF) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=2DD4BF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=2DD4BF) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=2DD4BF) ![Java](https://img.shields.io/badge/Java-24292F?style=flat-square&logo=openjdk&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-24292F?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![C](https://img.shields.io/badge/C-24292F?style=flat-square&logo=c&logoColor=2DD4BF) |
 
-## Tutorials
+## Tutorials and Notes
 
-Hands-on tutorials to help you get started with various tools and technologies.
-
-- [**Machine Learning Introduction**](https://github.com/gozsari/ML-OneDay-Course) — A one-day crash course covering core ML concepts and workflows
-- [**GitHub Actions**](https://github.com/gozsari/GitHub-Actions-Tutorials) — Step-by-step guide to CI/CD automation with GitHub Actions
-- [**Single Cell Analysis**](https://github.com/gozsari/Single-Cell-Data-Analysis) — End-to-end single-cell RNA-seq data analysis pipeline
-- [**Metabolomics Data Analysis**](https://github.com/gozsari/Metabolomics_Data_Analysis) — Metabolomics data processing and statistical analysis
-
----
+- [Introduction to Machine Learning](https://github.com/gozsari/ML-OneDay-Course): a one-day beginner course with hands-on notebooks
+- [GitHub Actions](https://github.com/gozsari/GitHub-Actions-Tutorials): first workflow, automated tests and deployment, step by step
+- [Single-Cell Data Analysis](https://github.com/gozsari/Single-Cell-Data-Analysis): study notes on single-cell RNA-seq
+- [Metabolomics Data Analysis](https://github.com/gozsari/Metabolomics_Data_Analysis): study notes on targeted and untargeted metabolomics
 
 ## GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=gozsari&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=gozsari&layout=compact&theme=tokyonight)
-![GitHub Streak](https://streak-stats.demolab.com/?user=gozsari&theme=tokyonight)
-
----
-
-## Let's Connect
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/gozsari">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" />
-  </a>
-  &nbsp;
-  <a href="mailto:gozsari@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="mailto:gokhan.ozsari@chalmers.se">
-    <img src="https://img.shields.io/badge/Chalmers_Email-003C71?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Chalmers Email" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img src="./profile/stats-light.svg" height="180" alt="GitHub activity statistics for gozsari" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img src="./profile/top-langs-light.svg" height="180" alt="Most used languages across gozsari's repositories" />
+  </picture>
 </p>
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gozsari&style=flat-square&color=blue" alt="Profile views" />
-</p>
-
-<p align="center"><i>Thanks for stopping by! Feel free to explore my repos or reach out for collaboration.</i></p>
+<p align="center"><i>Thanks for stopping by. Feel free to explore my repos or reach out about a collaboration.</i></p>

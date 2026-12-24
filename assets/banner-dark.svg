@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">Gökhan Özsari, Research Engineer and Data Engineer</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1A1C"/><stop offset="1" stop-color="#12302F"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#23403F" stroke-width="2"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="60" y="122" font-size="66" font-weight="700" letter-spacing="-1.5" fill="#F0F6F5">Gökhan Özsari</text>
+<rect x="63" y="146" width="72" height="5" rx="2.5" fill="#2DD4BF"/>
+<text x="62" y="194" font-size="26" fill="#A9BDBA">Research Engineer, Chalmers e-Commons</text>
+<text x="62" y="230" font-size="26" fill="#A9BDBA">Data Engineer, SciLifeLab Data Centre</text>
+</g>
+<g stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round" opacity="0.75">
+<line x1="881.9" y1="133.0" x2="975.0" y2="68.0"/>
+<line x1="881.9" y1="133.0" x2="975.0" y2="128.0"/>
+<line x1="881.9" y1="133.0" x2="975.0" y2="188.0"/>
+<line x1="881.9" y1="183.0" x2="975.0" y2="128.0"/>
+<line x1="881.9" y1="183.0" x2="975.0" y2="188.0"/>
+<line x1="881.9" y1="183.0" x2="975.0" y2="248.0"/>
+</g>
+<g stroke="#2DD4BF" stroke-width="1.5" opacity="0.4">
+<line x1="975.0" y1="68.0" x2="1060.0" y2="98.0"/>
+<line x1="975.0" y1="68.0" x2="1060.0" y2="158.0"/>
+<line x1="975.0" y1="68.0" x2="1060.0" y2="218.0"/>
+<line x1="975.0" y1="128.0" x2="1060.0" y2="98.0"/>
+<line x1="975.0" y1="128.0" x2="1060.0" y2="158.0"/>
+<line x1="975.0" y1="128.0" x2="1060.0" y2="218.0"/>
+<line x1="975.0" y1="188.0" x2="1060.0" y2="98.0"/>
+<line x1="975.0" y1="188.0" x2="1060.0" y2="158.0"/>
+<line x1="975.0" y1="188.0" x2="1060.0" y2="218.0"/>
+<line x1="975.0" y1="248.0" x2="1060.0" y2="98.0"/>
+<line x1="975.0" y1="248.0" x2="1060.0" y2="158.0"/>
+<line x1="975.0" y1="248.0" x2="1060.0" y2="218.0"/>
+<line x1="1060.0" y1="98.0" x2="1138.0" y2="158.0"/>
+<line x1="1060.0" y1="158.0" x2="1138.0" y2="158.0"/>
+<line x1="1060.0" y1="218.0" x2="1138.0" y2="158.0"/>
+</g>
+<g stroke="#9DB8B4" stroke-width="4" stroke-linecap="round">
+<line x1="752.0" y1="108.0" x2="795.3" y2="133.0"/>
+<line x1="795.3" y1="133.0" x2="795.3" y2="183.0"/>
+<line x1="795.3" y1="183.0" x2="752.0" y2="208.0"/>
+<line x1="752.0" y1="208.0" x2="708.7" y2="183.0"/>
+<line x1="708.7" y1="183.0" x2="708.7" y2="133.0"/>
+<line x1="708.7" y1="133.0" x2="752.0" y2="108.0"/>
+<line x1="838.6" y1="108.0" x2="881.9" y2="133.0"/>
+<line x1="881.9" y1="133.0" x2="881.9" y2="183.0"/>
+<line x1="881.9" y1="183.0" x2="838.6" y2="208.0"/>
+<line x1="838.6" y1="208.0" x2="795.3" y2="183.0"/>
+<line x1="795.3" y1="133.0" x2="838.6" y2="108.0"/>
+<line x1="708.7" y1="133.0" x2="665.4" y2="108.0"/>
+<line x1="708.7" y1="183.0" x2="665.4" y2="208.0"/>
+<line x1="838.6" y1="208.0" x2="838.6" y2="258.0"/>
+</g>
+<g stroke="#9DB8B4" stroke-width="2.5" stroke-linecap="round">
+<line x1="721.8" y1="133.9" x2="746.2" y2="119.8"/>
+<line x1="787.9" y1="143.9" x2="787.9" y2="172.1"/>
+<line x1="746.2" y1="196.2" x2="721.8" y2="182.1"/>
+<line x1="844.4" y1="119.8" x2="868.8" y2="133.9"/>
+<line x1="868.8" y1="182.1" x2="844.4" y2="196.2"/>
+</g>
+<g fill="#0F1A1C" stroke="#9DB8B4" stroke-width="3">
+<circle cx="752.0" cy="108.0" r="7"/>
+<circle cx="795.3" cy="133.0" r="7"/>
+<circle cx="795.3" cy="183.0" r="7"/>
+<circle cx="752.0" cy="208.0" r="7"/>
+<circle cx="708.7" cy="183.0" r="7"/>
+<circle cx="708.7" cy="133.0" r="7"/>
+<circle cx="838.6" cy="108.0" r="7"/>
+<circle cx="881.9" cy="133.0" r="7"/>
+<circle cx="881.9" cy="183.0" r="7"/>
+<circle cx="838.6" cy="208.0" r="7"/>
+</g>
+<g fill="#2DD4BF">
+<circle cx="665.4" cy="108.0" r="15"/>
+<circle cx="665.4" cy="208.0" r="15"/>
+<circle cx="838.6" cy="258.0" r="15"/>
+</g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#0F1A1C">
+<text x="665.4" y="113.7">N</text>
+<text x="665.4" y="213.7">F</text>
+<text x="838.6" y="263.7">O</text>
+</g>
+<g fill="#0F1A1C" stroke="#2DD4BF" stroke-width="3">
+<circle cx="975.0" cy="68.0" r="11"/>
+<circle cx="975.0" cy="128.0" r="11"/>
+<circle cx="975.0" cy="188.0" r="11"/>
+<circle cx="975.0" cy="248.0" r="11"/>
+<circle cx="1060.0" cy="98.0" r="11"/>
+<circle cx="1060.0" cy="158.0" r="11"/>
+<circle cx="1060.0" cy="218.0" r="11"/>
+</g>
+<circle cx="1138.0" cy="158.0" r="17" fill="#2DD4BF"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="t">
+<title id="t">A cell with a location pin on the nucleus</title>
+<rect width="480" height="150" rx="12" fill="#12302F"/>
+<ellipse cx="240" cy="75" rx="150" ry="60" fill="#1B4644" stroke="#2F6B67" stroke-width="4"/>
+<circle cx="206" cy="78" r="34" fill="#2F6B67" stroke="#D5EFEB" stroke-width="2.5"/>
+<circle cx="198.0" cy="84.0" r="11" fill="#1B4644"/>
+<g transform="rotate(-18 312 52)"><rect x="282" y="39" width="60" height="26" rx="13" fill="#2F6B67" stroke="#D5EFEB" stroke-width="2.5"/><path d="M292 52l7-7 7 14 7-14 7 14 7-14 6 7" fill="none" stroke="#D5EFEB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g fill="none" stroke="#D5EFEB" stroke-width="3" stroke-linecap="round">
+<path d="M262 96q22 12 44 0"/>
+<path d="M266 105q18 10 36 0"/>
+<path d="M271 114q13 7 26 0"/>
+</g>
+<g fill="#2F6B67">
+<circle cx="338.0" cy="90.0" r="8"/>
+<circle cx="140.0" cy="60.0" r="7"/>
+<circle cx="132.0" cy="88.0" r="5"/>
+<circle cx="256.0" cy="40.0" r="6"/>
+</g>
+<path d="M212 76c-13-17-19-25-19-34a19 19 0 0 1 38 0c0 9-6 17-19 34z" fill="#2DD4BF"/>
+<circle cx="212.0" cy="42.0" r="7" fill="#12302F"/>
+</svg>
