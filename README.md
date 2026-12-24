@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Gökhan Özsari, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
+  <img src="./assets/banner-light.svg" width="100%" alt="Gökhan Özsari, Project Lead of SciLifeLab OMERO, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
 </picture>
 
 <p align="center">
@@ -10,11 +10,28 @@
   <a href="mailto:gozsari@gmail.com"><img src="https://img.shields.io/badge/Personal_email-0F766E?style=flat&logo=gmail&logoColor=white" alt="Personal email: gozsari@gmail.com" /></a>
 </p>
 
-I'm a Research Engineer at Chalmers e-Commons and a Data Engineer at SciLifeLab Data Centre, with a Ph.D. in Computer Science and over 10 years of experience across academia and research infrastructure. I work on large-scale life science data projects, build research tools, and teach data science and machine learning.
+I lead SciLifeLab OMERO, a bioimage data management service for life science researchers in Sweden. I'm also a Research Engineer at Chalmers e-Commons and a Data Engineer at SciLifeLab Data Centre, with a Ph.D. in Computer Engineering and over 10 years of experience across academia and research infrastructure. Alongside OMERO, I build machine learning tools for protein and drug discovery research, and teach data science.
 
-**Focus:** Graph Neural Networks · Explainability · Transfer Learning · MLOps · Open Science and FAIR data
+**Focus:** Bioimage Data Management · Research Infrastructure · Graph Neural Networks · Explainability · MLOps · Open Science and FAIR data
 
-## Featured Projects
+## Leading SciLifeLab OMERO
+
+<a href="https://omero.scilifelab.se/landing/"><img src="./assets/projects/omero.svg" width="100%" alt="Illustration of microscopy images flowing into a shared store and out to people and compute" /></a>
+
+**Project Lead since August 2026 · Developer 2024 to August 2026**
+
+SciLifeLab OMERO gives life science researchers in Sweden and SciLifeLab facilities a shared place to store, view, annotate and share microscopy data. It is built on the open-source OMERO platform and is currently in its prototype phase.
+
+Working with the OMERO team, my contributions include:
+
+- **Platform:** running OMERO on Kubernetes with GitOps, including sign-in, backups and database upgrades
+- **Access and quotas:** syncing projects, users and storage allocations from SUPR, the Swedish system for research resource applications
+- **Performance:** benchmarking GPU training on image data read from OMERO, S3 and local storage
+- **User experience:** the public website and user documentation
+
+[Service](https://omero.scilifelab.se/landing/) · [Documentation](https://omero.scilifelab.se/docs/) · [Website source](https://github.com/ScilifelabDataCentre/omero-landing-page)
+
+## Research Tools
 
 <table>
   <tr>
@@ -69,7 +86,7 @@ See [Google Scholar](https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=e
 |---|---|
 | **ML and Explainability** | ![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=2DD4BF) ![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-24292F?style=flat-square&logo=pyg&logoColor=2DD4BF) ![TensorFlow](https://img.shields.io/badge/TensorFlow-24292F?style=flat-square&logo=tensorflow&logoColor=2DD4BF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=2DD4BF) ![modAL](https://img.shields.io/badge/modAL-24292F?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-24292F?style=flat-square) ![LIME](https://img.shields.io/badge/LIME-24292F?style=flat-square) ![Captum](https://img.shields.io/badge/Captum-24292F?style=flat-square) |
 | **MLOps and Data** | ![MLflow](https://img.shields.io/badge/MLflow-24292F?style=flat-square&logo=mlflow&logoColor=2DD4BF) ![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-24292F?style=flat-square&logo=weightsandbiases&logoColor=2DD4BF) ![Optuna](https://img.shields.io/badge/Optuna-24292F?style=flat-square&logo=optuna&logoColor=2DD4BF) ![Jupyter](https://img.shields.io/badge/Jupyter-24292F?style=flat-square&logo=jupyter&logoColor=2DD4BF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=2DD4BF) ![Neo4j](https://img.shields.io/badge/Neo4j-24292F?style=flat-square&logo=neo4j&logoColor=2DD4BF) |
-| **Apps and Infrastructure** | ![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=2DD4BF) ![Streamlit](https://img.shields.io/badge/Streamlit-24292F?style=flat-square&logo=streamlit&logoColor=2DD4BF) ![Gradio](https://img.shields.io/badge/Gradio-24292F?style=flat-square&logo=gradio&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2DD4BF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=2DD4BF) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=2DD4BF) ![Keycloak](https://img.shields.io/badge/Keycloak-24292F?style=flat-square&logo=keycloak&logoColor=2DD4BF) ![Locust](https://img.shields.io/badge/Locust-24292F?style=flat-square&logo=locust&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=2DD4BF) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=2DD4BF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=2DD4BF) |
+| **Apps and Infrastructure** | ![OMERO](https://img.shields.io/badge/OMERO-24292F?style=flat-square) ![Argo CD](https://img.shields.io/badge/Argo_CD-24292F?style=flat-square&logo=argo&logoColor=2DD4BF) ![Kustomize](https://img.shields.io/badge/Kustomize-24292F?style=flat-square) ![S3](https://img.shields.io/badge/S3-24292F?style=flat-square) ![Slurm](https://img.shields.io/badge/Slurm-24292F?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=2DD4BF) ![Streamlit](https://img.shields.io/badge/Streamlit-24292F?style=flat-square&logo=streamlit&logoColor=2DD4BF) ![Gradio](https://img.shields.io/badge/Gradio-24292F?style=flat-square&logo=gradio&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2DD4BF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=2DD4BF) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=2DD4BF) ![Keycloak](https://img.shields.io/badge/Keycloak-24292F?style=flat-square&logo=keycloak&logoColor=2DD4BF) ![Locust](https://img.shields.io/badge/Locust-24292F?style=flat-square&logo=locust&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=2DD4BF) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=2DD4BF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=2DD4BF) |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=2DD4BF) ![Java](https://img.shields.io/badge/Java-24292F?style=flat-square&logo=openjdk&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-24292F?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![C](https://img.shields.io/badge/C-24292F?style=flat-square&logo=c&logoColor=2DD4BF) |
 
 ## Tutorials and Notes
