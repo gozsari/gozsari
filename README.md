@@ -1,11 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Gökhan Özsari, Project Lead of SciLifeLab OMERO, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-cells-dark.svg" />
+  <img src="./assets/banner-cells-light.svg" width="100%" alt="Gökhan Özsari, Project Lead of SciLifeLab OMERO, Research Engineer at Chalmers e-Commons and Data Engineer at SciLifeLab Data Centre" />
 </picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gozsari"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=flat" alt="LinkedIn" /></a>
   <a href="https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-0F766E?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0000-0002-3023-9843"><img src="https://img.shields.io/badge/ORCID-0F766E?style=flat&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="mailto:gokhan.ozsari@chalmers.se"><img src="https://img.shields.io/badge/Work_email-0F766E?style=flat" alt="Work email: gokhan.ozsari@chalmers.se" /></a>
   <a href="mailto:gozsari@gmail.com"><img src="https://img.shields.io/badge/Personal_email-0F766E?style=flat&logo=gmail&logoColor=white" alt="Personal email: gozsari@gmail.com" /></a>
 </p>
@@ -71,6 +72,8 @@ Working with the OMERO team, my contributions include:
 
 ## Publications
 
+First author on all three papers.
+
 - **DTA-GNN: a toolkit for constructing target-specific drug–target affinity datasets and training graph neural networks**<br />
   *SoftwareX*, 2026 · [doi:10.1016/j.softx.2026.102671](https://doi.org/10.1016/j.softx.2026.102671)
 - **CAPIM: Catalytic activity and site prediction and analysis tool in multimer proteins**<br />
@@ -80,33 +83,23 @@ Working with the OMERO team, my contributions include:
 
 See [Google Scholar](https://scholar.google.com/citations?user=4WdOLK8AAAAJ&hl=en) for the full list.
 
-## Skills
+## Teaching
 
-| Area | Tools |
-|---|---|
-| **ML and Explainability** | ![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=2DD4BF) ![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-24292F?style=flat-square&logo=pyg&logoColor=2DD4BF) ![TensorFlow](https://img.shields.io/badge/TensorFlow-24292F?style=flat-square&logo=tensorflow&logoColor=2DD4BF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=2DD4BF) ![modAL](https://img.shields.io/badge/modAL-24292F?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-24292F?style=flat-square) ![LIME](https://img.shields.io/badge/LIME-24292F?style=flat-square) ![Captum](https://img.shields.io/badge/Captum-24292F?style=flat-square) |
-| **MLOps and Data** | ![MLflow](https://img.shields.io/badge/MLflow-24292F?style=flat-square&logo=mlflow&logoColor=2DD4BF) ![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-24292F?style=flat-square&logo=weightsandbiases&logoColor=2DD4BF) ![Optuna](https://img.shields.io/badge/Optuna-24292F?style=flat-square&logo=optuna&logoColor=2DD4BF) ![Jupyter](https://img.shields.io/badge/Jupyter-24292F?style=flat-square&logo=jupyter&logoColor=2DD4BF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=2DD4BF) ![Neo4j](https://img.shields.io/badge/Neo4j-24292F?style=flat-square&logo=neo4j&logoColor=2DD4BF) |
-| **Apps and Infrastructure** | ![OMERO](https://img.shields.io/badge/OMERO-24292F?style=flat-square) ![Argo CD](https://img.shields.io/badge/Argo_CD-24292F?style=flat-square&logo=argo&logoColor=2DD4BF) ![Kustomize](https://img.shields.io/badge/Kustomize-24292F?style=flat-square) ![S3](https://img.shields.io/badge/S3-24292F?style=flat-square) ![Slurm](https://img.shields.io/badge/Slurm-24292F?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-24292F?style=flat-square&logo=flask&logoColor=2DD4BF) ![Streamlit](https://img.shields.io/badge/Streamlit-24292F?style=flat-square&logo=streamlit&logoColor=2DD4BF) ![Gradio](https://img.shields.io/badge/Gradio-24292F?style=flat-square&logo=gradio&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2DD4BF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=2DD4BF) ![Ansible](https://img.shields.io/badge/Ansible-24292F?style=flat-square&logo=ansible&logoColor=2DD4BF) ![Keycloak](https://img.shields.io/badge/Keycloak-24292F?style=flat-square&logo=keycloak&logoColor=2DD4BF) ![Locust](https://img.shields.io/badge/Locust-24292F?style=flat-square&logo=locust&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=2DD4BF) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=2DD4BF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=2DD4BF) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=2DD4BF) ![Java](https://img.shields.io/badge/Java-24292F?style=flat-square&logo=openjdk&logoColor=2DD4BF) ![C++](https://img.shields.io/badge/C%2B%2B-24292F?style=flat-square&logo=cplusplus&logoColor=2DD4BF) ![C](https://img.shields.io/badge/C-24292F?style=flat-square&logo=c&logoColor=2DD4BF) |
+- **Introduction to Machine Learning:** a one-day beginner course with hands-on notebooks, prepared for the Chalmers e-Commons course [Introduction to Digital Resources](https://www.chalmers.se/en/infrastructure/ecommons/training-and-education/introduction-to-digital-resources/) · [Materials](https://github.com/gozsari/ML-OneDay-Course) · [DOI](https://doi.org/10.5281/zenodo.14249784)
 
 ## Tutorials and Notes
 
-- [Introduction to Machine Learning](https://github.com/gozsari/ML-OneDay-Course): a one-day beginner course with hands-on notebooks
 - [GitHub Actions](https://github.com/gozsari/GitHub-Actions-Tutorials): first workflow, automated tests and deployment, step by step
 - [Single-Cell Data Analysis](https://github.com/gozsari/Single-Cell-Data-Analysis): study notes on single-cell RNA-seq
 - [Metabolomics Data Analysis](https://github.com/gozsari/Metabolomics_Data_Analysis): study notes on targeted and untargeted metabolomics
 
-## GitHub Stats
+## Skills
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
-    <img src="./profile/stats-light.svg" height="180" alt="GitHub activity statistics for gozsari" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
-    <img src="./profile/top-langs-light.svg" height="180" alt="Most used languages across gozsari's repositories" />
-  </picture>
-</p>
+| Area | Tools |
+|---|---|
+| **Machine Learning** | ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=2DD4BF) ![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=2DD4BF) ![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-24292F?style=flat-square&logo=pyg&logoColor=2DD4BF) ![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=2DD4BF) ![SHAP](https://img.shields.io/badge/SHAP-24292F?style=flat-square) |
+| **MLOps and Apps** | ![MLflow](https://img.shields.io/badge/MLflow-24292F?style=flat-square&logo=mlflow&logoColor=2DD4BF) ![Weights & Biases](https://img.shields.io/badge/Weights_%26_Biases-24292F?style=flat-square&logo=weightsandbiases&logoColor=2DD4BF) ![Optuna](https://img.shields.io/badge/Optuna-24292F?style=flat-square&logo=optuna&logoColor=2DD4BF) ![Gradio](https://img.shields.io/badge/Gradio-24292F?style=flat-square&logo=gradio&logoColor=2DD4BF) |
+| **Infrastructure** | ![OMERO](https://img.shields.io/badge/OMERO-24292F?style=flat-square) ![Kubernetes](https://img.shields.io/badge/Kubernetes-24292F?style=flat-square&logo=kubernetes&logoColor=2DD4BF) ![Argo CD](https://img.shields.io/badge/Argo_CD-24292F?style=flat-square&logo=argo&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=2DD4BF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=2DD4BF) |
+| **Data and Compute** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=2DD4BF) ![S3](https://img.shields.io/badge/S3-24292F?style=flat-square) ![Slurm](https://img.shields.io/badge/Slurm-24292F?style=flat-square) |
 
 <p align="center"><i>Thanks for stopping by. Feel free to explore my repos or reach out about a collaboration.</i></p>
